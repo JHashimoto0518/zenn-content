@@ -154,11 +154,14 @@ https://code.visualstudio.com/docs/devcontainers/containers
 
 ```plain
 .claude/skills/new-slide/
-├── SKILL.md              # 手順書
-├── assets/slide.md       # テンプレート
+├── SKILL.md                # 手順書
+├── assets/slide.md         # テンプレート
 └── scripts/
-    ├── connpass-info.sh  # イベント名と開催日を取得
-    └── scaffold.sh       # コピー・置換・README 追記
+    ├── connpass-info.sh    # イベント名と開催日を取得
+    ├── scaffold.sh         # コピー・置換・README 追記
+    ├── use-candidate.sh    # 登壇先未定のスライドをイベントに移す
+    ├── to-candidate.sh     # 取りやめになったスライドを登壇先未定に戻す
+    └── lib.sh              # 上のスクリプトで共通の処理（置換、README の表の更新）
 ```
 
 コピーや置換、README への追記は、シェルスクリプトで行います。毎回同じ結果がほしい処理は AI に任せず、スクリプトにしておくことで、結果が安定します。一方、スライドの構成や文章は Claude Code が考えます。
