@@ -3,7 +3,7 @@ title: "Marp と Claude Code で AWS 構成図入りのスライド作成を自�
 emoji: "🤖"
 type: "tech" # tech: 技術記事 / idea: アイデア
 topics: ["devcontainer", "Marp", "ClaudeCode", "AWS", "構成図"]
-published: false
+published: true
 ---
 
 ## はじめに
